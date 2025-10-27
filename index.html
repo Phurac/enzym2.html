@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiz Enzym – Mức Thông hiểu (25 câu)</title>
+<style>
+:root{
+  --bg:#f7fbff;--card:#fff;--accent:#0b74de;
+  --ok:#28a745;--err:#dc3545;--muted:#6c757d;
+}
+body{font-family:"Segoe UI",sans-serif;background:var(--bg);color:#111;margin:0;padding:18px}
+.wrap{max-width:980px;margin:0 auto}
+h1{text-align:center;color:var(--accent)}
+.card{background:var(--card);border-radius:10px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,0.06);margin-top:20px}
+.q{margin:12px 0;padding:12px;border-radius:8px;border-left:6px solid transparent;transition:.2s}
+.q:hover{box-shadow:0 4px 12px rgba(0,0,0,0.05)}
+.opts label{display:block;padding:6px;border-radius:6px;cursor:pointer}
+.opts label:hover{background:#eef6ff}
+.answer,.explain{display:none;margin-top:6px}
+.answer{font-weight:bold;color:#004080}
+.explain{background:#f6fbff;padding:8px;border-radius:6px;border-left:4px solid #007bff}
+button{padding:10px 18px;border:none;border-radius:6px;cursor:pointer;font-weight:600;font-size:15px}
+#submitBtn{background:var(--accent);color:#fff}
+#retryBtn{background:#eaf3ff;color:var(--accent);border:1px solid #cfe6ff}
+.controls{text-align:center;margin:20px 0}
+#result{text-align:center;font-size:1.2rem;margin-top:14px;font-weight:bold}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Quiz Enzym – Mức Thông hiểu (25 câu)</h1>
+<p style="text-align:center;color:#555">Trắc nghiệm 4 lựa chọn. Sau khi nộp bài, hệ thống sẽ chấm điểm theo thang 10.</p>
+
+<div class="card" id="quiz">
+
+<!-- 1 -->
+<div class="q" data-answer="B">
+<h3>1. Vì sao enzym làm tăng tốc độ phản ứng mà không làm thay đổi hằng số cân bằng?</h3>
+<div class="opts">
+<label><input type="radio" name="q1" value="A">A. Enzym cung cấp năng lượng cho phản ứng</label>
+<label><input type="radio" name="q1" value="B">B. Enzym chỉ làm giảm năng lượng hoạt hóa, không ảnh hưởng đến năng lượng tự do của chất phản ứng</label>
+<label><input type="radio" name="q1" value="C">C. Enzym thay đổi hướng phản ứng</label>
+<label><input type="radio" name="q1" value="D">D. Enzym tham gia vào phản ứng vĩnh viễn</label>
+</div>
+<div class="answer">Đáp án: B</div>
+<div class="explain">Enzym chỉ giảm Ea giúp phản ứng nhanh hơn, nhưng không làm thay đổi ΔG hay hằng số cân bằng K.</div>
+</div>
+
+<!-- 2 -->
+<div class="q" data-answer="C">
+<h3>2. Khi tăng nồng độ cơ chất, tốc độ phản ứng enzym sẽ:</h3>
+<div class="opts">
+<label><input type="radio" name="q2" value="A">A. Luôn tăng vô hạn</label>
+<label><input type="radio" name="q2" value="B">B. Giảm dần</label>
+<label><input type="radio" name="q2" value="C">C. Tăng đến một giá trị cực đại Vmax rồi bão hòa</label>
+<label><input type="radio" name="q2" value="D">D. Không thay đổi</label>
+</div>
+<div class="answer">Đáp án: C</div>
+<div class="explain">Theo động học Michaelis–Menten, khi [S] tăng, v→Vmax khi tất cả enzym bão hòa cơ chất.</div>
+</div>
+
+<!-- 3 -->
+<div class="q" data-answer="A">
+<h3>3. Tại sao pH ảnh hưởng đến hoạt tính enzym?</h3>
+<div class="opts">
+<label><input type="radio" name="q3" value="A">A. Vì pH thay đổi ion hóa của nhóm chức trong trung tâm hoạt động</label>
+<label><input type="radio" name="q3" value="B">B. Vì pH chỉ ảnh hưởng đến nồng độ cơ chất</label>
+<label><input type="radio" name="q3" value="C">C. Vì enzym bị biến tính cơ học</label>
+<label><input type="radio" name="q3" value="D">D. Không liên quan đến hoạt tính</label>
+</div>
+<div class="answer">Đáp án: A</div>
+<div class="explain">pH làm thay đổi trạng thái ion hóa của acid amin tại active site, ảnh hưởng liên kết và hoạt tính enzym.</div>
+</div>
+
+<!-- 4 -->
+<div class="q" data-answer="D">
+<h3>4. Khi nhiệt độ vượt quá mức tối ưu, hoạt tính enzym giảm vì:</h3>
+<div class="opts">
+<label><input type="radio" name="q4" value="A">A. Tốc độ phản ứng giảm theo Arrhenius</label>
+<label><input type="radio" name="q4" value="B">B. Cơ chất bay hơi</label>
+<label><input type="radio" name="q4" value="C">C. Nhiệt làm giảm năng lượng hoạt hóa</label>
+<label><input type="radio" name="q4" value="D">D. Enzym bị biến tính, mất cấu trúc bậc ba</label>
+</div>
+<div class="answer">Đáp án: D</div>
+<div class="explain">Khi vượt quá nhiệt độ tối ưu (~40–50°C), enzym bị biến tính, mất cấu hình không gian, không còn hoạt tính.</div>
+</div>
+
+<!-- 5 -->
+<div class="q" data-answer="C">
+<h3>5. Trong phản ứng có enzym, khi [S] &lt;&lt; K<sub>M</sub>, tốc độ phản ứng tỷ lệ với:</h3>
+<div class="opts">
+<label><input type="radio" name="q5" value="A">A. [E]</label>
+<label><input type="radio" name="q5" value="B">B. Vmax</label>
+<label><input type="radio" name="q5" value="C">C. [S]</label>
+<label><input type="radio" name="q5" value="D">D. 1/[S]</label>
+</div>
+<div class="answer">Đáp án: C</div>
+<div class="explain">Ở [S] thấp, v ≈ (Vmax/Km)×[S], tức là tốc độ tỷ lệ thuận với nồng độ cơ chất.</div>
+</div>
+
+<!-- 6 -->
+<div class="q" data-answer="A">
+<h3>6. Khi nồng độ enzym tăng gấp đôi, Vmax sẽ:</h3>
+<div class="opts">
+<label><input type="radio" name="q6" value="A">A. Tăng gấp đôi</label>
+<label><input type="radio" name="q6" value="B">B. Không đổi</label>
+<label><input type="radio" name="q6" value="C">C. Giảm một nửa</label>
+<label><input type="radio" name="q6" value="D">D. Bằng 0</label>
+</div>
+<div class="answer">Đáp án: A</div>
+<div class="explain">Vmax tỉ lệ thuận với [E]; tăng enzym → tăng số trung tâm hoạt động → Vmax tăng gấp đôi.</div>
+</div>
+
+<!-- 7 -->
+<div class="q" data-answer="C">
+<h3>7. Tại sao enzym có tính đặc hiệu cao?</h3>
+<div class="opts">
+<label><input type="radio" name="q7" value="A">A. Do enzym tan trong nước</label>
+<label><input type="radio" name="q7" value="B">B. Vì enzym chứa kim loại</label>
+<label><input type="radio" name="q7" value="C">C. Vì cấu trúc ba chiều của enzym chỉ phù hợp với cơ chất nhất định</label>
+<label><input type="radio" name="q7" value="D">D. Do phản ứng xảy ra nhanh</label>
+</div>
+<div class="answer">Đáp án: C</div>
+<div class="explain">Đặc hiệu do cấu hình không gian (mô hình “chìa–khóa” hoặc “induced fit”) phù hợp riêng với cơ chất.</div>
+</div>
+
+<!-- 8 -->
+<div class="q" data-answer="B">
+<h3>8. Trong ức chế cạnh tranh, điều gì xảy ra khi tăng nồng độ cơ chất đủ cao?</h3>
+<div class="opts">
+<label><input type="radio" name="q8" value="A">A. Vmax giảm</label>
+<label><input type="radio" name="q8" value="B">B. Ức chế bị vượt qua, Vmax không đổi</label>
+<label><input type="radio" name="q8" value="C">C. K<sub>M</sub> giảm</label>
+<label><input type="radio" name="q8" value="D">D. Enzym mất hoạt tính</label>
+</div>
+<div class="answer">Đáp án: B</div>
+<div class="explain">Tăng [S] cạnh tranh lại chất ức chế tại active site → đạt Vmax bình thường.</div>
+</div>
+
+<!-- 9 -->
+<div class="q" data-answer="D">
+<h3>9. Một enzym có K<sub>M</sub> thấp hơn có ý nghĩa gì?</h3>
+<div class="opts">
+<label><input type="radio" name="q9" value="A">A. Hoạt tính thấp</label>
+<label><input type="radio" name="q9" value="B">B. Bão hòa chậm</label>
+<label><input type="radio" name="q9" value="C">C. Ái lực yếu với cơ chất</label>
+<label><input type="radio" name="q9" value="D">D. Ái lực cao với cơ chất</label>
+</div>
+<div class="answer">Đáp án: D</div>
+<div class="explain">Km thấp → đạt 1/2 Vmax ở nồng độ [S] thấp → ái lực cao với cơ chất.</div>
+</div>
+
+<!-- 10 -->
+<div class="q" data-answer="A">
+<h3>10. Nhiệt độ tăng nhẹ thường làm tăng hoạt tính enzym vì:</h3>
+<div class="opts">
+<label><input type="radio" name="q10" value="A">A. Va chạm giữa enzym và cơ chất tăng</label>
+<label><input type="radio" name="q10" value="B">B. Enzym bền hơn</label>
+<label><input type="radio" name="q10" value="C">C. pH tăng</label>
+<label><input type="radio" name="q10" value="D">D. Cơ chất ít tan</label>
+</div>
+<div class="answer">Đáp án: A</div>
+<div class="explain">Nhiệt độ tăng làm tăng động năng, tăng xác suất va chạm hiệu quả giữa enzym và cơ chất.</div>
+</div>
+
+<!-- 11 -->
+<div class="q" data-answer="C">
+<h3>11. Khi nồng độ cơ chất rất cao, enzym bị ức chế do?</h3>
+<div class="opts">
+<label><input type="radio" name="q11" value="A">A. pH giảm</label>
+<label><input type="radio" name="q11" value="B">B. Tăng Vmax</label>
+<label><input type="radio" name="q11" value="C">C. Ức chế cơ chất (substrate inhibition)</label>
+<label><input type="radio" name="q11" value="D">D. Thiếu coenzyme</label>
+</div>
+<div class="answer">Đáp án: C</div>
+<div class="explain">Nồng độ [S] quá cao có thể gây ức chế do cơ chất gắn vào vị trí dị vị → giảm hoạt tính.</div>
+</div>
+
+<!-- 12 -->
+<div class="q" data-answer="D">
+<h3>12. Enzym allosteric có đặc điểm gì khác so với enzym Michaelis–Menten cổ điển?</h3>
+<div class="opts">
+<label><input type="radio" name="q12" value="A">A. Có một trung tâm hoạt động</label>
+<label><input type="radio" name="q12" value="B">B. Đồ thị v–[S] dạng hyperbol</label>
+<label><input type="radio" name="q12" value="C">C. Không điều hòa bởi chất khác</label>
+<label><input type="radio" name="q12" value="D">D. Có nhiều tiểu đơn vị và bị điều hòa bởi chất hoạt hóa/ức chế dị vị</label>
+</div>
+<div class="answer">Đáp án: D</div>
+<div class="explain">Enzym allosteric gồm nhiều tiểu đơn vị, có vị trí dị vị điều hòa hoạt tính (đồ thị dạng sigmoide).</div>
+</div>
+
+<!-- 13 -->
+<div class="q" data-answer="B">
+<h3>13. Tốc độ phản ứng enzym phụ thuộc chủ yếu vào yếu tố nào khi enzym bão hòa cơ chất?</h3>
+<div class="opts">
+<label><input type="radio" name="q13" value="A">A. [S]</label>
+<label><input type="radio" name="q13" value="B">B. [E]</label>
+<label><input type="radio" name="q13" value="C">C. Nhiệt độ</label>
+<label><input type="radio" name="q13" value="D">D. pH</label>
+</div>
+<div class="answer">Đáp án: B</div>
+<div class="explain">Khi bão hòa cơ chất, tốc độ chỉ phụ thuộc vào lượng enzym có mặt (vì Vmax ∝ [E]).</div>
+</div>
+
+<!-- 14 -->
+<div class="q" data-answer="C">
+<h3>14. Enzym LDH (lactate dehydrogenase) xúc tác phản ứng nào trong chuyển hóa?</h3>
+<div class="opts">
+<label><input type="radio" name="q14" value="A">A. Pyruvat → Acetyl-CoA</label>
+<label><input type="radio" name="q14" value="B">B. Glucose → Glucose-6-phosphate</label>
+<label><input type="radio" name="q14" value="C">C. Pyruvat ⇌ Lactat</label>
+<label><input type="radio" name="q14" value="D">D. α-Ketoglutarat ⇌ Glutamat</label>
+</div>
+<div class="answer">Đáp án: C</div>
+<div class="explain">LDH xúc tác phản ứng thuận nghịch Pyruvat ↔ Lactat (sử dụng NADH/NAD⁺).</div>
+</div>
+
+<!-- 15 -->
+<div class="q" data-answer="A">
+<h3>15. Vì sao hoạt tính enzym trong huyết tương tăng trong tổn thương mô?</h3>
+<div class="opts">
+<label><input type="radio" name="q15" value="A">A. Do enzym bị rò rỉ ra khỏi tế bào bị tổn thương</label>
+<label><input type="radio" name="q15" value="B">B. Vì gan tăng tổng hợp enzym</label>
+<label><input type="radio" name="q15" value="C">C. Vì enzym tăng hấp thu</label>
+<label><input type="radio" name="q15" value="D">D. Vì enzym bị phá huỷ</label>
+</div>
+<div class="answer">Đáp án: A</div>
+<div class="explain">Tế bào tổn thương → màng bị phá → enzym nội bào (AST, ALT, CK...) thoát vào máu.</div>
+</div>
+<!-- 16 -->
+<div class="q" data-answer="B">
+<h3>16. Enzym kinase thực hiện phản ứng nào?</h3>
+<div class="opts">
+<label><input type="radio" name="q16" value="A">A. Oxy hóa khử</label>
+<label><input type="radio" name="q16" value="B">B. Chuyển nhóm phosphate từ ATP sang cơ chất</label>
+<label><input type="radio" name="q16" value="C">C. Cắt liên kết peptide</label>
+<label><input type="radio" name="q16" value="D">D. Thủy phân lipid</label>
+</div>
+<div class="answer">Đáp án: B</div>
+<div class="explain">Kinase xúc tác chuyển nhóm phosphate (P) từ ATP sang cơ chất — ví dụ hexokinase, phosphofructokinase.</div>
+</div>
+
+<!-- 17 -->
+<div class="q" data-answer="A">
+<h3>17. Enzym dehydrogenase có coenzyme đi kèm thường là?</h3>
+<div class="opts">
+<label><input type="radio" name="q17" value="A">A. NAD⁺ hoặc FAD</label>
+<label><input type="radio" name="q17" value="B">B. Biotin</label>
+<label><input type="radio" name="q17" value="C">C. Pyridoxal phosphate</label>
+<label><input type="radio" name="q17" value="D">D. CoA</label>
+</div>
+<div class="answer">Đáp án: A</div>
+<div class="explain">Dehydrogenase xúc tác phản ứng oxy hóa khử, sử dụng NAD⁺, NADP⁺ hoặc FAD làm coenzyme.</div>
+</div>
+
+<!-- 18 -->
+<div class="q" data-answer="C">
+<h3>18. Vì sao enzym allosteric không tuân theo phương trình Michaelis–Menten?</h3>
+<div class="opts">
+<label><input type="radio" name="q18" value="A">A. Vì enzym không có cấu trúc protein</label>
+<label><input type="radio" name="q18" value="B">B. Vì chúng không có cơ chất đặc hiệu</label>
+<label><input type="radio" name="q18" value="C">C. Vì có nhiều tiểu đơn vị tương tác hợp tác → đồ thị sigmoide</label>
+<label><input type="radio" name="q18" value="D">D. Vì không bị ức chế</label>
+</div>
+<div class="answer">Đáp án: C</div>
+<div class="explain">Tương tác giữa các tiểu đơn vị tạo hiệu ứng hợp tác (cooperativity) → đồ thị tốc độ có dạng chữ S.</div>
+</div>
+
+<!-- 19 -->
+<div class="q" data-answer="D">
+<h3>19. Enzym nào tham gia vào phản ứng chuyển nhóm amin giữa acid amin và acid α-keto?</h3>
+<div class="opts">
+<label><input type="radio" name="q19" value="A">A. Dehydrogenase</label>
+<label><input type="radio" name="q19" value="B">B. Decarboxylase</label>
+<label><input type="radio" name="q19" value="C">C. Hydrolase</label>
+<label><input type="radio" name="q19" value="D">D. Transaminase (aminotransferase)</label>
+</div>
+<div class="answer">Đáp án: D</div>
+<div class="explain">Transaminase (ví dụ ALT, AST) xúc tác trao đổi nhóm amin giữa acid amin và α-keto acid.</div>
+</div>
+
+<!-- 20 -->
+<div class="q" data-answer="A">
+<h3>20. Vì sao enzym CK-MB được dùng trong chẩn đoán nhồi máu cơ tim?</h3>
+<div class="opts">
+<label><input type="radio" name="q20" value="A">A. Vì CK-MB đặc hiệu cho cơ tim và tăng nhanh trong huyết thanh sau tổn thương</label>
+<label><input type="radio" name="q20" value="B">B. Vì có trong gan</label>
+<label><input type="radio" name="q20" value="C">C. Vì bền trong môi trường acid</label>
+<label><input type="radio" name="q20" value="D">D. Vì tổng hợp bởi thận</label>
+</div>
+<div class="answer">Đáp án: A</div>
+<div class="explain">CK-MB là isoenzym của creatine kinase, đặc hiệu cơ tim, tăng trong 3–6h sau nhồi máu cơ tim.</div>
+</div>
+
+<!-- 21 -->
+<div class="q" data-answer="B">
+<h3>21. Enzym phosphatase và kinase có tác dụng trái ngược nhau ở điểm nào?</h3>
+<div class="opts">
+<label><input type="radio" name="q21" value="A">A. Cả hai đều thêm nhóm phosphate</label>
+<label><input type="radio" name="q21" value="B">B. Kinase gắn, phosphatase loại bỏ nhóm phosphate</label>
+<label><input type="radio" name="q21" value="C">C. Cả hai đều loại bỏ P</label>
+<label><input type="radio" name="q21" value="D">D. Không liên quan phosphate</label>
+</div>
+<div class="answer">Đáp án: B</div>
+<div class="explain">Kinase chuyển P từ ATP vào cơ chất; phosphatase thủy phân loại bỏ nhóm phosphate.</div>
+</div>
+
+<!-- 22 -->
+<div class="q" data-answer="C">
+<h3>22. Enzym decarboxylase thực hiện loại phản ứng nào?</h3>
+<div class="opts">
+<label><input type="radio" name="q22" value="A">A. Thêm CO₂ vào cơ chất</label>
+<label><input type="radio" name="q22" value="B">B. Oxy hóa khử</label>
+<label><input type="radio" name="q22" value="C">C. Loại bỏ CO₂ khỏi phân tử</label>
+<label><input type="radio" name="q22" value="D">D. Thêm nhóm amin</label>
+</div>
+<div class="answer">Đáp án: C</div>
+<div class="explain">Decarboxylase xúc tác phản ứng tách CO₂ khỏi acid carboxylic, thường trong chuyển hóa acid amin.</div>
+</div>
+
+<!-- 23 -->
+<div class="q" data-answer="A">
+<h3>23. Enzym nào sau đây thuộc nhóm ligase?</h3>
+<div class="opts">
+<label><input type="radio" name="q23" value="A">A. DNA ligase</label>
+<label><input type="radio" name="q23" value="B">B. Amylase</label>
+<label><input type="radio" name="q23" value="C">C. Dehydrogenase</label>
+<label><input type="radio" name="q23" value="D">D. Isomerase</label>
+</div>
+<div class="answer">Đáp án: A</div>
+<div class="explain">Ligase xúc tác gắn kết 2 phân tử dùng năng lượng (ATP), như DNA ligase nối mạch DNA.</div>
+</div>
+
+<!-- 24 -->
+<div class="q" data-answer="D">
+<h3>24. Enzym nào xúc tác chuyển dạng giữa glucose-6-phosphate và fructose-6-phosphate?</h3>
+<div class="opts">
+<label><input type="radio" name="q24" value="A">A. Hydrolase</label>
+<label><input type="radio" name="q24" value="B">B. Transferase</label>
+<label><input type="radio" name="q24" value="C">C. Ligase</label>
+<label><input type="radio" name="q24" value="D">D. Isomerase</label>
+</div>
+<div class="answer">Đáp án: D</div>
+<div class="explain">Isomerase xúc tác chuyển đổi đồng phân, ở đây là giữa glucose-6P và fructose-6P (phản ứng đồng phân hóa).</div>
+</div>
+
+<!-- 25 -->
+<div class="q" data-answer="B">
+<h3>25. Enzym nào chịu trách nhiệm tạo liên kết peptide trong ribosome?</h3>
+<div class="opts">
+<label><input type="radio" name="q25" value="A">A. Protein synthetase</label>
+<label><input type="radio" name="q25" value="B">B. Peptidyl transferase (ribozym của rRNA)</label>
+<label><input type="radio" name="q25" value="C">C. Pepsin</label>
+<label><input type="radio" name="q25" value="D">D. Protease</label>
+</div>
+<div class="answer">Đáp án: B</div>
+<div class="explain">Peptidyl transferase nằm trong rRNA của ribosome, xúc tác hình thành liên kết peptide trong quá trình dịch mã.</div>
+</div>
+
+</div> <!-- end of quiz -->
+
+<div class="controls">
+  <button id="submitBtn">Nộp bài</button>
+  <button id="retryBtn">Làm lại</button>
+</div>
+
+<div id="result"></div>
+
+<script>
+const submitBtn=document.getElementById("submitBtn");
+const retryBtn=document.getElementById("retryBtn");
+const qs=document.querySelectorAll(".q");
+const resultDiv=document.getElementById("result");
+
+submitBtn.addEventListener("click",()=>{
+  let score=0;
+  qs.forEach(q=>{
+    const ans=q.dataset.answer;
+    const sel=q.querySelector("input[type=radio]:checked");
+    const exp=q.querySelector(".explain");
+    const ansDiv=q.querySelector(".answer");
+    exp.style.display="block";
+    ansDiv.style.display="block";
+    if(sel){
+      if(sel.value===ans){q.style.borderLeft="6px solid var(--ok)";score++;}
+      else{q.style.borderLeft="6px solid var(--err)";}
+    }else{q.style.borderLeft="6px solid var(--muted)";}
+  });
+  const mark=(score/qs.length*10).toFixed(1);
+  resultDiv.innerHTML=`<h3>Bạn đúng ${score}/${qs.length} câu<br>Điểm: <span style="color:#007bff">${mark}/10</span></h3>`;
+  window.scrollTo({top:document.body.scrollHeight,behavior:"smooth"});
+});
+
+retryBtn.addEventListener("click",()=>{
+  qs.forEach(q=>{
+    q.querySelectorAll("input[type=radio]").forEach(i=>i.checked=false);
+    q.style.borderLeft="6px solid transparent";
+    q.querySelector(".explain").style.display="none";
+    q.querySelector(".answer").style.display="none";
+  });
+  resultDiv.innerHTML="";
+  window.scrollTo({top:0,behavior:"smooth"});
+});
+</script>
+</body>
+</html>
+
